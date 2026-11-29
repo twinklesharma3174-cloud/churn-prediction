@@ -1,9 +1,4 @@
-# churn-prediction
-python -m venv .venv
-# Windows:  .venv\Scripts\activate
-# Mac/Linux: source .venv/bin/activate
-pip install pandas numpy matplotlib scikit-learn jupyter
-pip freeze > requirements.txt
+
 # Customer Churn Prediction
 
 ## Problem
@@ -25,3 +20,4 @@ not a good metric here.
 ## Status
 - Day 1: loaded and inspected a sample CSV, computed the baseline.
 - Next: work on the real Telco churn dataset.
+Day 2: explore real Telco data, fix TotalCharges, churn by contract.
